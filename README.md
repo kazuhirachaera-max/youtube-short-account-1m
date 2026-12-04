@@ -39,6 +39,12 @@ A complete, repeatable system for building a Shorts channel that maximizes **rea
 | 06 | [Analytics & Iteration](docs/06-analytics-and-iteration.md) | KPI tree, benchmarks, diagnosis flowchart, the winner-remix loop | Weekly / monthly |
 | 07 | [Growth Roadmap](docs/07-growth-roadmap.md) | Phase gates 0 → 1K → 10K → 100K → 1M, team and monetization plan | Monthly check |
 | 08 | [Platform Rules (Dec 2026)](docs/08-platform-rules-2026.md) | Current algorithm and monetization facts to build around, with sources | Re-verify quarterly |
+| 09 | [Viral Research Engine](docs/09-viral-research-engine.md) | **Niche: cinematic mystery & unbelievable stories (faceless).** Formats, hooks, topics, editing style, emotional triggers, scoring and the weekly research workflow | Weekly research, monthly re-score |
+
+### Idea bank: 200 ranked Shorts ideas
+- [`ideas/200-shorts-ideas.md`](ideas/200-shorts-ideas.md): ranked by audience demand + shareability, with hook, format, trigger and *why it works* for every idea, plus a 30-Short launch slate
+- [`ideas/200-shorts-ideas.csv`](ideas/200-shorts-ideas.csv): the same data, sortable in a spreadsheet
+- [`ideas/ideas-source.psv`](ideas/ideas-source.psv): the source of truth. Edit it, then run `python3 tools/build_ideas.py`
 
 ### Templates & tools
 - [`templates/script-template.md`](templates/script-template.md): one-page script plus pre-flight check
@@ -46,6 +52,7 @@ A complete, repeatable system for building a Shorts channel that maximizes **rea
 - [`templates/weekly-review.md`](templates/weekly-review.md): the 30-minute weekly review agenda
 - [`templates/idea-bank.csv`](templates/idea-bank.csv): scored idea backlog
 - [`templates/content-tracker.csv`](templates/content-tracker.csv): per-Short performance log (feeds the scorecard)
+- [`tools/build_ideas.py`](tools/build_ideas.py): validates and re-ranks the idea bank and regenerates the CSV, the Markdown and the launch slate
 - [`tools/shorts_scorecard.py`](tools/shorts_scorecard.py): ranks your Shorts against **your own** baseline, finds outliers to remix, and diagnoses each Short's weakest stage (hook, retention or conversion)
 
 ```bash

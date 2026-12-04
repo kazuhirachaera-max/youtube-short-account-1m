@@ -10,7 +10,7 @@ Fill this in honestly. Every downstream decision (pillars, hooks, cadence, roadm
 | What do people already ask you for advice on? | |
 | What have you done or learned that most people haven't (skills, job, experiences, access)? | |
 | What could you talk about for 100 videos without running out? | |
-| On camera, voice-only, or faceless? (Faceless is harder after the Oct 2026 originality update. See doc 08.) | |
+| On camera, voice-only, or faceless? (Faceless is harder after the Oct 2026 originality update. See doc 08.) | **Fully faceless** (originality plan: doc 09 §9) |
 | Language(s) and primary country | |
 | Hours per week you can commit, realistically | |
 | Budget per month (tools, editor, gear) | |
@@ -20,8 +20,8 @@ Fill this in honestly. Every downstream decision (pillars, hooks, cadence, roadm
 ## B. Niche
 | Question | Answer |
 |---|---|
-| Niche in one sentence: *"Shorts about ___ for ___ who want ___"* | |
-| Broad category (finance, fitness, food, tech, comedy, education, gaming, beauty, business, other) | |
+| Niche in one sentence: *"Shorts about ___ for ___ who want ___"* | **Cinematic mystery and unbelievable true stories** for curious viewers who want the real story behind history's strangest events (positioning draft: doc 09 §1) |
+| Broad category (finance, fitness, food, tech, comedy, education, gaming, beauty, business, other) | Education / entertainment: mystery & history storytelling |
 | Sub-niche or angle that makes it yours | |
 | How is the niche monetized beyond AdSense (products, affiliates, sponsors, services)? | |
 | 3 candidate niches if you're undecided (score them in doc 01 §1) | 1. / 2. / 3. |
