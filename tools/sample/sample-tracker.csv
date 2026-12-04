@@ -1,0 +1,41 @@
+id,publish_date,title,pillar,hook_type,length_s,views,engaged_views,viewed_pct,avg_pct_viewed,avg_view_duration_s,likes,comments,shares,subs_gained,notes
+S-001,2026-09-01,Demo short 1,Experiment,Result first,24,3621,2534,66.0,84.9,20.4,144,2,11,0,synthetic demo data
+S-002,2026-09-02,Demo short 2,Reach,Contrarian,55,23569,16498,68.3,77.0,42.4,942,48,135,26,synthetic demo data
+S-003,2026-09-03,Demo short 3,Authority,Question,42,2291,1603,68.9,85.3,35.8,91,2,11,2,synthetic demo data
+S-004,2026-09-04,Demo short 4,Reach,Curiosity gap,35,6318,4422,77.4,73.3,25.6,252,13,19,6,synthetic demo data
+S-005,2026-09-05,Demo short 5,Authority,Result first,29,2304,1612,74.7,75.4,21.9,92,4,12,4,synthetic demo data
+S-006,2026-09-06,Demo short 6,Authority,Ranking,29,4790,3353,70.8,77.5,22.5,191,4,16,8,synthetic demo data
+S-007,2026-09-07,Demo short 7,Experiment,Contrarian,18,11735,8214,86.0,91.0,16.4,469,30,67,3,synthetic demo data
+S-008,2026-09-08,Demo short 8,Authority,Number + specificity,55,3544,2480,69.8,104.3,57.4,141,9,8,8,synthetic demo data
+S-009,2026-09-09,Demo short 9,Community,Number + specificity,29,2392,1674,58.6,111.2,32.3,95,1,5,2,synthetic demo data
+S-010,2026-09-10,Demo short 10,Experiment,Number + specificity,24,3119,2183,69.7,73.0,17.5,124,7,16,3,synthetic demo data
+S-011,2026-09-11,Demo short 11,Community,Result first,55,6058,4240,80.1,80.1,44.0,242,6,20,8,synthetic demo data
+S-012,2026-09-12,Demo short 12,Reach,Question,29,2967,2076,65.8,80.3,23.3,118,8,13,4,synthetic demo data
+S-013,2026-09-13,Demo short 13,Experiment,Question,42,502,351,56.1,61.6,25.9,20,0,1,0,synthetic demo data
+S-014,2026-09-14,Demo short 14,Authority,Contrarian,18,32437,22705,73.4,74.1,13.3,1297,43,40,72,synthetic demo data
+S-015,2026-09-15,Demo short 15,Authority,Contrarian,55,4126,2888,58.0,73.7,40.5,165,4,11,8,synthetic demo data
+S-016,2026-09-16,Demo short 16,Authority,Result first,29,43874,30711,75.5,95.0,27.5,1754,31,66,111,synthetic demo data
+S-017,2026-09-17,Demo short 17,Community,Result first,55,32727,22908,55.8,85.1,46.8,1309,60,37,54,synthetic demo data
+S-018,2026-09-18,Demo short 18,Reach,Question,24,7050,4935,61.2,77.9,18.7,282,9,14,7,synthetic demo data
+S-019,2026-09-19,Demo short 19,Community,Question,29,21265,14885,60.8,91.3,26.5,850,49,126,27,synthetic demo data
+S-020,2026-09-20,Demo short 20,Authority,Result first,55,3413,2389,77.6,89.1,49.0,136,10,19,10,synthetic demo data
+S-021,2026-09-21,Demo short 21,Reach,Result first,18,7219,5053,75.2,92.1,16.6,288,12,30,13,synthetic demo data
+S-022,2026-09-22,Demo short 22,Reach,Ranking,35,42064,29444,73.0,64.5,22.6,1682,114,133,11,synthetic demo data
+S-023,2026-09-23,Demo short 23,Reach,Ranking,24,4220,2954,80.7,45,10.8,168,12,4,8,synthetic demo data
+S-024,2026-09-24,Demo short 24,Experiment,Question,42,4287,3000,59.3,84.9,35.7,171,8,4,4,synthetic demo data
+S-025,2026-09-25,Demo short 25,Authority,Ranking,29,1707,1194,55.6,76.2,22.1,68,1,5,3,synthetic demo data
+S-026,2026-09-26,Demo short 26,Reach,Question,42,7622,5335,58.6,54.7,23.0,304,11,42,7,synthetic demo data
+S-027,2026-09-27,Demo short 27,Reach,Question,42,16145,11301,69.0,96.6,40.6,645,37,61,22,synthetic demo data
+S-028,2026-09-28,Demo short 28,Authority,Result first,18,5449,3814,71.6,65.1,11.7,217,8,22,9,synthetic demo data
+S-029,2026-09-29,Demo short 29,Authority,Question,42,6527,4568,65.5,93.5,39.3,261,17,37,8,synthetic demo data
+S-030,2026-09-30,Demo short 30,Experiment,Result first,35,8222,5755,67.7,89.9,31.5,328,13,11,8,synthetic demo data
+S-031,2026-10-01,Demo short 31,Authority,Curiosity gap,55,181034,126723,74.1,94.4,51.9,7241,521,541,453,synthetic demo data
+S-032,2026-10-02,Demo short 32,Reach,Number + specificity,29,9933,6953,76.3,76.7,22.3,397,12,45,8,synthetic demo data
+S-033,2026-10-03,Demo short 33,Reach,Contrarian,18,9110,6377,64.9,88.0,15.8,364,26,45,7,synthetic demo data
+S-034,2026-10-04,Demo short 34,Reach,Contrarian,35,5631,3941,92,77.5,27.1,225,14,24,12,synthetic demo data
+S-035,2026-10-05,Demo short 35,Authority,Result first,24,4433,3103,58.6,77.9,18.7,177,6,6,7,synthetic demo data
+S-036,2026-10-06,Demo short 36,Authority,Contrarian,29,138774,97141,91.1,84.0,24.4,5550,414,428,222,synthetic demo data
+S-037,2026-10-07,Demo short 37,Authority,Result first,42,13414,9389,80.1,88.3,37.1,536,32,32,39,synthetic demo data
+S-038,2026-10-08,Demo short 38,Authority,Question,24,768,537,58.8,78.5,18.8,30,1,1,2,synthetic demo data
+S-039,2026-10-09,Demo short 39,Reach,Number + specificity,55,9299,6509,73.1,67.5,37.1,371,9,19,6,synthetic demo data
+S-040,2026-10-10,Demo short 40,Community,Curiosity gap,18,15876,11113,78.4,76.3,13.7,635,41,17,8,synthetic demo data
