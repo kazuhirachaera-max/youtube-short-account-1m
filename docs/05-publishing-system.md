@@ -30,7 +30,7 @@ Publishing is a **distribution decision**, not an upload. The schedule, packagin
 - Avoid hashtag spam. One to three relevant hashtags in the description is enough; `#shorts` is optional for videos that are vertical and ≤3 min.
 
 ### Thumbnail / cover frame
-- Custom Shorts thumbnails rolled out in 2026 (Partner Program first; see doc 08). If you have them, design a **mobile-legible** cover: one face or object, 2–4 words, high contrast.
+- Custom Shorts thumbnails are now available to **all creators** on desktop and mobile (reported Dec 2026; see doc 08). Design a **mobile-legible** cover for every Short: one face or object, 2–4 words, high contrast.
 - If not, choose the **cover frame** in the mobile app: an expressive face plus visible on-screen text.
 - Covers matter most on the **channel page, search and the Shorts shelf**. Feed viewers see the video itself. Keep a consistent grid look so the channel page sells the next 10 videos.
 

@@ -204,12 +204,23 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--window", type=int, default=30, help="Shorts in the rolling baseline (default 30)")
     ap.add_argument("--outlier", type=float, default=3.0, help="outlier threshold, x median views (default 3)")
     ap.add_argument("--markdown", type=Path, help="also write the report to this file")
+    ap.add_argument("--exclude", action="append", default=[], metavar="START:END",
+                    help="leave out Shorts published in this date range (YYYY-MM-DD:YYYY-MM-DD), "
+                         "e.g. a period of known YouTube analytics glitches; repeatable")
     args = ap.parse_args(argv)
 
     if not args.csv.exists():
         print(f"error: {args.csv} not found", file=sys.stderr)
         return 1
     rows = load(args.csv)
+    for spec in args.exclude:
+        start, _, end = spec.partition(":")
+        if not start or not end:
+            print(f"error: --exclude expects START:END, got {spec!r}", file=sys.stderr)
+            return 1
+        before = len(rows)
+        rows = [r for r in rows if not (start <= r.get("publish_date", "") <= end)]
+        print(f"(excluded {before - len(rows)} Shorts published {start} to {end})")
     if not rows:
         print("No Shorts with a 'views' value yet. Add rows to the tracker after publishing.")
         return 0
